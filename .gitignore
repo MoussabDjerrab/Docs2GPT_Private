@@ -175,3 +175,6 @@ node_modules/
 .vscode/settings.json
 /models/
 model/
+
+##
+deployment/logs.txt

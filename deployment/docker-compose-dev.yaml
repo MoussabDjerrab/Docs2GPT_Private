@@ -4,7 +4,7 @@ services:
   redis:
     image: redis:6-alpine
     ports:
-      - 6379:6379
+      - 6380:6380
 
   mongo:
     image: mongo:6
